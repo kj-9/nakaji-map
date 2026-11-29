@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "c93FWltTGuA",
+                "name": "横綱ラーメン",
+                "version": "1.2",
+                "address": "横綱ラーメン 福岡市西区福重2丁目",
+                "open_location_code": "8Q5GH89C+53",
+                "url": "https://www.geocoding.jp/?q=%E6%A8%AA%E7%B6%B1%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E8%A5%BF%E5%8C%BA%E7%A6%8F%E9%87%8D2%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県福岡市西区福重２丁目２−４２ 横綱ラーメン",
+                "error": null,
+                "title": "こういう店を最高と言います!!!本当に美味い福岡の豚骨ラーメン店",
+                "publishedAt": "2026-11-27T10:00:29Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.320177,
+                    33.567951
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "4fzH5LqXaa4",
                 "name": "中華川菜 蓮華",
                 "version": "1.2",
