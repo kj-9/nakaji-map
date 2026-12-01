@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "PmS0nKLpylY",
+                "name": "麺屋 おおやま",
+                "version": "1.2",
+                "address": "麺屋 おおやま 春日市昇町5丁目",
+                "open_location_code": "8Q5GGFF2+Q4",
+                "url": "https://www.geocoding.jp/?q=%E9%BA%BA%E5%B1%8B%20%E3%81%8A%E3%81%8A%E3%82%84%E3%81%BE%20%E6%98%A5%E6%97%A5%E5%B8%82%E6%98%87%E7%94%BA5%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県春日市昇町５丁目１３９ リビエールKASUGA 1階 伊吹いりこ醤油らぁ麺 麺屋おおやま",
+                "error": null,
+                "title": "中島大絶賛!!!唯一無二の味!!!絶対感動するラーメン店!!!",
+                "publishedAt": "2026-12-01T10:00:03Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.450373,
+                    33.524391
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "c93FWltTGuA",
                 "name": "横綱ラーメン",
                 "version": "1.2",
