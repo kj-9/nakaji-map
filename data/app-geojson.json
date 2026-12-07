@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "aLL_Dfqbj2w",
+                "name": "ラーメン山本",
+                "version": "1.2",
+                "address": "ラーメン山本 春日市下白水南1丁目",
+                "open_location_code": "8Q5GGCGW+VG",
+                "url": "https://www.geocoding.jp/?q=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%B1%B1%E6%9C%AC%20%E6%98%A5%E6%97%A5%E5%B8%82%E4%B8%8B%E7%99%BD%E6%B0%B4%E5%8D%971%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県春日市下白水南１丁目８−６ ラーメンやまもと 春日本店",
+                "error": null,
+                "title": "THE名店!!!福岡最高と言われる焼きめしに大感動!!!",
+                "publishedAt": "2026-12-04T10:00:07Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.446303,
+                    33.527239
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "PmS0nKLpylY",
                 "name": "麺屋 おおやま",
                 "version": "1.2",
