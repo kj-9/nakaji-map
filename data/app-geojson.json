@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "2FJ1KejJZTU",
+                "name": "楽味処 暖",
+                "version": "1.2",
+                "address": "楽味処 暖 福岡市中央区草香江2丁目",
+                "open_location_code": "8Q5GH9HF+VR",
+                "url": "https://www.geocoding.jp/?q=%E6%A5%BD%E5%91%B3%E5%87%A6%20%E6%9A%96%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%8D%89%E9%A6%99%E6%B1%9F2%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県福岡市中央区草香江２丁目７−２０ プリンセス草香江 楽味処 暖",
+                "error": null,
+                "title": "感動するぞ!!!福岡最高峰のとんかつに悶絶!!!",
+                "publishedAt": "2026-12-08T10:00:27Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.374625,
+                    33.579687
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "aLL_Dfqbj2w",
                 "name": "ラーメン山本",
                 "version": "1.2",
