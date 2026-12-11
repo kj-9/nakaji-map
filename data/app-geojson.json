@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "ya6F3v4TpSU",
+                "name": "お好み焼き味美",
+                "version": "1.2",
+                "address": "お好み焼き味美 福岡市中央区草香江1丁目",
+                "open_location_code": "8Q5GH9JF+VQ",
+                "url": "https://www.geocoding.jp/?q=%E3%81%8A%E5%A5%BD%E3%81%BF%E7%84%BC%E3%81%8D%E5%91%B3%E7%BE%8E%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E4%B8%AD%E5%A4%AE%E5%8C%BA%E8%8D%89%E9%A6%99%E6%B1%9F1%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県福岡市中央区草香江１丁目９−１２ お好み焼き 味美",
+                "error": null,
+                "title": "THE名店シリーズ!!!この店のお好み焼きは福岡の宝です!!!",
+                "publishedAt": "2026-12-11T10:00:26Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.37439,
+                    33.582205
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "2FJ1KejJZTU",
                 "name": "楽味処 暖",
                 "version": "1.2",
