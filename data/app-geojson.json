@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "zJ9sQMHdPqA",
+                "name": "鶏屋香車",
+                "version": "1.2",
+                "address": "鶏屋香車 福岡市早良区西新4丁目",
+                "open_location_code": "8Q5GH9J5+VW",
+                "url": "https://www.geocoding.jp/?q=%E9%B6%8F%E5%B1%8B%E9%A6%99%E8%BB%8A%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E6%97%A9%E8%89%AF%E5%8C%BA%E8%A5%BF%E6%96%B04%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県福岡市早良区西新４丁目７−１７−１０５ 鶏屋 香車",
+                "error": null,
+                "title": "一度は絶対食べておくべき福岡の絶品ラーメン!!!",
+                "publishedAt": "2026-12-15T10:30:11Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.35976,
+                    33.582225
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "ya6F3v4TpSU",
                 "name": "お好み焼き味美",
                 "version": "1.2",
