@@ -4,6 +4,29 @@
         {
             "type": "Feature",
             "properties": {
+                "video_id": "W4NJU1Eb_oY",
+                "name": "マルコウ",
+                "version": "1.2",
+                "address": "マルコウ 福岡市早良区西新5丁目",
+                "open_location_code": "8Q5GH9J5+P2",
+                "url": "https://www.geocoding.jp/?q=%E3%83%9E%E3%83%AB%E3%82%B3%E3%82%A6%20%E7%A6%8F%E5%B2%A1%E5%B8%82%E6%97%A9%E8%89%AF%E5%8C%BA%E8%A5%BF%E6%96%B05%E4%B8%81%E7%9B%AE",
+                "needs_to_verify": "yes",
+                "google_maps": "福岡県福岡市早良区西新５丁目４−１ マルコウ",
+                "error": null,
+                "title": "チャンポンと半チャーハン選手権があったらこの店が優勝かも!!!",
+                "publishedAt": "2026-12-18T10:00:13Z"
+            },
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    130.357556,
+                    33.581828
+                ]
+            }
+        },
+        {
+            "type": "Feature",
+            "properties": {
                 "video_id": "zJ9sQMHdPqA",
                 "name": "鶏屋香車",
                 "version": "1.2",
